@@ -10,7 +10,7 @@ use std::env;
 use std::path::PathBuf;
 use std::process::{exit, Command};
 
-const CANDIDATES: &[&str] = &["fontforge","font-manager"];
+const CANDIDATES: &[&str] = &["fontforge", "font-manager"];
 
 #[derive(Parser)]
 #[command(name = "sigmaos-craft-font", about = "Craft typography for SigmaOS")]
@@ -60,7 +60,10 @@ fn main() {
         Commands::Status => match pick(None) {
             Some(p) => println!("sigmaos-craft-font: ready — using {}", p.display()),
             None => {
-                eprintln!("sigmaos-craft-font: no backing application found; install one of: {}", CANDIDATES.join(", "));
+                eprintln!(
+                    "sigmaos-craft-font: no backing application found; install one of: {}",
+                    CANDIDATES.join(", ")
+                );
                 exit(1);
             }
         },

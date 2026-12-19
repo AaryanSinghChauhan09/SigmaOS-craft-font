@@ -1,6 +1,6 @@
 ---
 name: sigmaos-craft-font-maintenance
-description: Maintain SigmaOS-craft-font (system): Craft typography and font editor for SigmaOS
+description: "Maintain SigmaOS-craft-font (system): Craft typography and font editor for SigmaOS"
 ---
 
 # SigmaOS-craft-font Maintenance & Parity Skill

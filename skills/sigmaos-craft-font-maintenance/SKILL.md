@@ -25,12 +25,12 @@ Use this skill whenever modifying `SigmaOS-craft-font` code, tests, manifests, o
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** implemented
+- **Test Evidence:** 2 cargo #[test] cases; see STATUS.md for verification evidence
+- **Next Milestone:** See STATUS.md §1 and wiki REMAINING_WORK.md backlog
+- **CI Workflows:** ci.yml
+- **Git State:** `main` @ 32722b1; uncommitted changes present
 
 ## 3. Rules & Guidelines
 

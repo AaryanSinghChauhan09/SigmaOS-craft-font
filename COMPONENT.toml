@@ -9,3 +9,6 @@ status = "consolidated"
 into = "SigmaOS-craft-core"
 date = "2026-12-04"
 note = "Template scaffold merged into SigmaOS-craft-core per CONSOLIDATION.toml; repo archived (reversible via unarchive)."
+
+[maturity]
+status = "implemented"

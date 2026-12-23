@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-craft-font"
 version = "0.1.0"
-category = "craft"
+category = "i18n"
 description = "Craft typography and font editor for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"

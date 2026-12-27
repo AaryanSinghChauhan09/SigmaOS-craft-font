@@ -1,7 +1,7 @@
 # SigmaOS-craft-font
 
 - **Description:** Craft typography and font editor for SigmaOS
-- **Language:** Rust · **Maturity:** Consolidated
+- **Language:** rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~178 non-empty LOC
 - **Tests:** inline/unit tests detected
 
